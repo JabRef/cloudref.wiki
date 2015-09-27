@@ -6,7 +6,7 @@ Instead of rewriting JabRef for the cloud or reimplementing [web-based solutions
 
 We want JabRef and CloudRef working together to drive [Science 2.0](https://en.wikipedia.org/wiki/Science_2.0).
 The goal is to develop a web-based counterpart for JabRef.
-We believe that [BibTeX] is still the bibliography format to use, although [BibLaTeX], [BibTeXML], and [CrossTex] are good alternatives.
+We believe that [BibTeX] is still the bibliography format to use, although [BibLaTeX], [BibTeXML], and [CrossTeX] are good alternatives.
 
 Currently, there are two use cases of BibTeX files:
   * (UC1) Store a bibliography of papers (for collecting, categorizing, commenting, putting in relation, sharing, using as related work for a publication)
@@ -60,7 +60,7 @@ This section lists services which can be used by JabRef as client.
   [BibTeX]: http://www.bibtex.org/Format/
   [BibTeXML]: https://github.com/Zearin/BibTeXML
   [BibLaTeX]: http://ftp.fau.de/ctan/help/Catalogue/entries/biblatex.html
-  [CrossTex]: https://github.com/JabRef/CrossRefX
+  [CrossTeX]: http://www.cs.cornell.edu/people/egs/crosstex/
   [dblp]: http://dblp.uni-trier.de/
   [Google Scholar]: http://scholar.google.com/
   [JabRef]: https://github.com/JabRef/jabref

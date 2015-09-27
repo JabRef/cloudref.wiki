@@ -55,9 +55,7 @@ This section lists services which can be used by JabRef as client.
 * Show new citations of a paper
 
 ## Prerequisites
-* Unique BibTeX keys
-  * no more hazzle with different keys being inconsistent across different systems
-  * First idea: `[authorIni][year]-[title:abbr:]` (See [Key patterns help](http://jabref.sourceforge.net/help/LabelPatterns.php)). TODO: the title should get more readable.
+* Unique BibTeX keys. See #6.
 
   [BibTeX]: http://www.bibtex.org/Format/
   [BibTeXML]: https://github.com/Zearin/BibTeXML

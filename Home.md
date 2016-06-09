@@ -1,10 +1,10 @@
-# CloudRef
+# JabCloud
 
 [JabRef] is the leading desktop bilbiography management software.
 More and more users want to use a web based interface to collaborate.
 Instead of rewriting JabRef for the cloud or reimplementing [web-based solutions](https://github.com/JabRef/jabref/wiki/Alternatives#collaborative), we want to create a new product offering a new way of collaboration.
 
-We want JabRef and CloudRef working together to drive [Science 2.0](https://en.wikipedia.org/wiki/Science_2.0).
+We want JabRef and JabCloud working together to drive [Science 2.0](https://en.wikipedia.org/wiki/Science_2.0).
 The goal is to develop a web-based counterpart for JabRef.
 We believe that [BibTeX] is still the bibliography format to use, although [BibLaTeX], [BibTeXML], and [CrossTeX] are good alternatives.
 
@@ -26,7 +26,7 @@ All in all, provided BibTeX entries mostly are incomplete or even wrong.
 
 ## Current status
 This project is in the **planning** phase.
-Please input your thoughts by editing this wiki or creating an [issue](https://github.com/JabRef/cloudref/issues).
+Please input your thoughts by editing this wiki or creating an [issue](https://github.com/JabRef/jabcloud/issues).
 
 ## Web interface
 This section lists features which are offered by a web interface and accessible by humans.

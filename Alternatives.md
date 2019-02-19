@@ -1,3 +1,1 @@
-This pages lists alternative solutions of CloudRef.
-
-Currently, the list is maintained at https://github.com/JabRef/jabref/wiki/Alternatives#collaborative
+Alterantives to CloudRef are listed at <https://ultimate-comparisons.github.io/ultimate-reference-management-software-comparison/> and <https://github.com/JabRef/jabref/wiki/Alternatives#collaborative>.
